@@ -1,0 +1,180 @@
+# Python.gitignore (based on the common GitHub template)
+# https://github.com/github/gitignore/blob/main/Python.gitignore
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# PEP 582; used by e.g. pythonz, pypa/pipx
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+.sage.py
+
+# Environments
+env/
+venv/
+ENV/
+.venv/
+.env/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+site/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite3
+
+# Build / packaging
+*.egg
+*.egg-info/
+*.whl
+
+# Caches
+*.log
+*.pot
+
+# Optional: compiled Cython files
+*.c
+*.so
+
+# Ignore compiled python files anywhere in the repo
+*.pyc
+
+# Ignore common data/model artifacts and large binaries
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.ckpt
+*.pth
+*.pt
+*.joblib
+*.pkl
+
+# Datasets and raw data (assumption: raw datasets live in these folders)
+/data/raw/
+/data/samples/
+
+# If you want to ignore all data files under data/ (be careful: this will ignore processed artifacts already committed)
+# Uncomment the next line if you do not want any files in /data/ tracked
+# /data/
+
+# Ignore notebook checkpoints and outputs
+*.nbconvert.ipynb
+
+# Keep this repository-level exception: allow a .gitkeep in data/processed if you need an empty folder tracked
+# !/data/processed/.gitkeep
+
+# End of .gitignore
